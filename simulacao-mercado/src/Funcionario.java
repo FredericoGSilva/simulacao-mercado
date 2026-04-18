@@ -31,7 +31,7 @@ public class Funcionario {
         System.out.println("==================================");
         System.out.println("Funcionário: "+nome);
         System.out.println("Sistema ativo: "+sistemaAtivo);
-        System.out.print("Cadastre até "+MAX_ITENS+" alimentos.");
+        System.out.println("Cadastre até "+MAX_ITENS+" alimentos.");
         System.out.println("==================================\n");
 
         // Dar nome ao alimento ou pede para sair.
@@ -81,7 +81,11 @@ public class Funcionario {
         }
 
         System.out.println("Status: "+statusEstoque);
-        System.out.println("==================================");
+        System.out.println("========================================\n");
     }
+
+    public String[] getAlimentos() { return alimentos; }
+    public double[] getPrecos() { return precos; }
+    public int getTotalItens() { return totalItens; }
 
 }

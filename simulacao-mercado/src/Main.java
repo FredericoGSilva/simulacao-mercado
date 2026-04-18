@@ -7,6 +7,9 @@ public class Main {
         Funcionario funcionario = new Funcionario("Maria");
         funcionario.cadastrarAlimentos();
 
+        Cliente cliente = new Cliente("João", 200.00, 50.00);
+        cliente.comprarRealizada(funcionario.getAlimentos(), funcionario.getPrecos(),
+                funcionario.getTotalItens());
 
 
     }
